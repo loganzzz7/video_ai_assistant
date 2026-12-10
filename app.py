@@ -24,7 +24,7 @@ def initialize_rag():
 
 st.set_page_config(page_title="YoutubeTutor", page_icon="🎥", layout="centered")
 
-st.title("🎥 YoutubeTutor")
+st.title("🎥 YouTube_Tutor")
 
 st.write(
     "Ask questions about an educational video using "
