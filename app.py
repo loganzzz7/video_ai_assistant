@@ -22,7 +22,7 @@ def initialize_rag():
     return vector_store
 
 
-st.set_page_config(page_title="YoutubeTutor", page_icon="🎥", layout="centered")
+st.set_page_config(page_title="YouTube_Tutor", page_icon="🎥", layout="centered")
 
 st.title("🎥 YouTube_Tutor")
 
