@@ -1,5 +1,5 @@
 # YouTube_Tutor
-For my project, I made a multimodal AI assistant for educational YouTube videos. Users can ask questions about a video and get answers grounded in the video context via transcript. They can also ask about a specific frame and the answer uses both the transcript and the given frame.
+A multimodal AI assistant for educational YouTube videos. Users can ask questions about a video and get answers grounded in the video context via transcript. They can also ask about a specific frame and the answer uses both the transcript and the given frame.
 
 I built this project because of a pain point I had experienced when I first started in CS. I found that I sometimes had to screenshot a picture of the part I didn't understand in a YouTube video and ask an AI model about it by manually to fully grasp the content. This project converts that whole process into one application.
 
